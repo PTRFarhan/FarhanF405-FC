@@ -1,5 +1,10 @@
 # Riwayat perubahan
 
+## 2.3 (24 Desember 2026)
+* Firmware ArduPilot untuk semua kendaraan: Plane, Copter, Heli, Rover, Sub, Antenna Tracker, Blimp
+* ArduPilot naik ke rilis stabil 4.7.3, menggantikan ArduPlane 4.8.0-dev
+* Hardware dan INAV tidak berubah
+
 ## 2.2 (24 Desember 2026)
 * Model 3D semua komponen di KiCad
 * Dev board di soket cewek 2x15 dan tiang penahan di case

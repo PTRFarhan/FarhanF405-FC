@@ -119,7 +119,7 @@ PCB: dua papan, masing masing 49 x 59,2 mm, 2 lapis, tebal 1,6 mm. Papan `power`
 
 Pilih salah satu. Untuk keduanya: lepas GPS dan telemetri, tahan tombol B0, colok USB, lalu lepas tombol. **Jangan pakai firmware revisi 1**, karena arah IMU berbeda.
 
-**ArduPilot** (`firmware/ardupilot`): ArduPlane 4.8.0-dev, commit 63c1638. Flash `arduplane_with_bl.hex` lewat STM32CubeProgrammer. Pembaruan berikutnya cukup file `.apj` dari Mission Planner. Ini versi pengembangan, jadi untuk terbang lebih aman kompilasi ulang dari rilis stabil: salin `FarhanF405` ke `libraries/AP_HAL_ChibiOS/hwdef/`, salin `FarhanF405_bl.bin` ke `Tools/bootloaders/`, lalu `./waf configure --board FarhanF405` dan `./waf plane`.
+**ArduPilot** (`firmware/ardupilot`): ArduPilot 4.7.3 stabil untuk pesawat, multirotor, helikopter, rover, kapal selam, antenna tracker, dan blimp. Untuk pesawat, flash `plane/arduplane_with_bl.hex` lewat STM32CubeProgrammer. Pembaruan berikutnya cukup file `.apj` dari Mission Planner. Daftar lengkap ada di [firmware/README.md](../firmware/README.md).
 
 **INAV** (`firmware/inav`): INAV 9.1.0 rilis stabil, target FARHANF405. Di INAV Configurator versi 9 buka Firmware Flasher, pilih Load firmware [Local], ambil `inav_9.1.0_FARHANF405.hex`, aktifkan Full chip erase, lalu flash.
 

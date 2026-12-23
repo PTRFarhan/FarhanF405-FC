@@ -1,6 +1,6 @@
 # FarhanF405-FC
 
-Flight controller STM32F405 modular untuk pesawat fixed wing. Semua komponennya modul jadi dan komponen berkaki, jadi bisa disolder tangan tanpa SMD. Pinout mengikuti Matek F405-WING dengan penyesuaian untuk slot microSD bawaan dev board.
+Flight controller STM32F405 modular, dirancang untuk pesawat fixed wing dan bisa memakai semua firmware kendaraan ArduPilot. Semua komponennya modul jadi dan komponen berkaki, jadi bisa disolder tangan tanpa SMD. Pinout mengikuti Matek F405-WING dengan penyesuaian untuk slot microSD bawaan dev board.
 
 *Hand-solderable, module-based STM32F405 flight controller for fixed wing aircraft. KiCad PCBs, INAV and ArduPilot firmware, and a 3D printable case.*
 
@@ -25,7 +25,7 @@ Flight controller STM32F405 modular untuk pesawat fixed wing. Semua komponennya 
 | Jalur daya | Dirancang untuk 40 A dengan tembaga 2 oz, belum diuji |
 | BEC | MP1584EN 5 V, digabung dengan BEC ESC lewat dioda |
 | Ukuran | PCB 49 x 59,2 mm, case 53,4 x 63,6 x 37,8 mm |
-| Firmware | INAV 9.1.0, ArduPlane 4.8.0-dev |
+| Firmware | ArduPilot 4.7.3 (Plane, Copter, Heli, Rover, Sub, Tracker, Blimp) dan INAV 9.1.0 |
 
 ## Isi repo
 
@@ -35,7 +35,7 @@ Flight controller STM32F405 modular untuk pesawat fixed wing. Semua komponennya 
 | [`hardware/gerber`](hardware/gerber) | File siap kirim ke pabrik PCB |
 | [`hardware/step`](hardware/step) | Kedua PCB lengkap dengan komponen, format STEP |
 | [`firmware/inav`](firmware/inav) | Hex, target `FARHANF405`, dan patch |
-| [`firmware/ardupilot`](firmware/ardupilot) | Hex, apj, bootloader, dan hwdef |
+| [`firmware/ardupilot`](firmware/ardupilot) | 7 firmware ArduPilot, bootloader, dan hwdef. [Daftar dan cara flash](firmware/README.md) |
 | [`case`](case) | STL, plate Bambu Lab P1S, dan sumber OpenSCAD |
 | [`docs`](docs) | Panduan rakit, wiring, skematik PDF, dan gambar |
 | [`tools`](tools) | Skrip Python yang membangkitkan skematik, PCB, dan model 3D |
