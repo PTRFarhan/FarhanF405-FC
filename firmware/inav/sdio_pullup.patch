@@ -1,0 +1,20 @@
+diff --git a/src/main/drivers/sdcard/sdmmc_sdio_f4xx.c b/src/main/drivers/sdcard/sdmmc_sdio_f4xx.c
+index f6b9d01..7631fe5 100644
+--- a/src/main/drivers/sdcard/sdmmc_sdio_f4xx.c
++++ b/src/main/drivers/sdcard/sdmmc_sdio_f4xx.c
+@@ -1402,8 +1402,13 @@ bool SD_Initialize_LL(DMA_t dma)
+     const IO_t clk = IOGetByTag(IO_TAG(PC12));
+     const IO_t cmd = IOGetByTag(IO_TAG(PD2));
+ 
+-#define SDIO_DATA       IO_CONFIG(GPIO_Mode_AF, GPIO_Speed_100MHz, GPIO_OType_PP, GPIO_PuPd_NOPULL)
+-#define SDIO_CMD        IO_CONFIG(GPIO_Mode_AF, GPIO_Speed_100MHz, GPIO_OType_PP, GPIO_PuPd_NOPULL)
++#ifdef SDCARD_SDIO_PULLUP
++#define SDIO_PUPD       GPIO_PuPd_UP
++#else
++#define SDIO_PUPD       GPIO_PuPd_NOPULL
++#endif
++#define SDIO_DATA       IO_CONFIG(GPIO_Mode_AF, GPIO_Speed_100MHz, GPIO_OType_PP, SDIO_PUPD)
++#define SDIO_CMD        IO_CONFIG(GPIO_Mode_AF, GPIO_Speed_100MHz, GPIO_OType_PP, SDIO_PUPD)
+ #define SDIO_CLK        IO_CONFIG(GPIO_Mode_AF, GPIO_Speed_100MHz, GPIO_OType_PP, GPIO_PuPd_NOPULL)
+ 
+     IOInit(d0, OWNER_SDCARD, RESOURCE_NONE, 0);

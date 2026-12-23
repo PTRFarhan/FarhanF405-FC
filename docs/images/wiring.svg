@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1330" font-family="DejaVu Sans, Arial, sans-serif"><rect width="1500" height="1330" fill="#fafbfc"/>
+<text x="750.0" y="44" font-size="30" text-anchor="middle" font-weight="700" fill="#111">Diagram wiring FC F405 Modular</text>
+<text x="750.0" y="72" font-size="17" text-anchor="middle" font-weight="400" fill="#445">Dilihat dari atas, hidung pesawat ke atas. TX dari FC selalu masuk ke RX perangkat.</text>
+<rect x="540" y="290" width="420" height="690" rx="22" fill="#e6f1ea" stroke="#1f6b45" stroke-width="4"/>
+<rect x="640" y="480" width="220" height="220" rx="10" fill="#fff" stroke="#334" stroke-width="2.5"/>
+<text x="750.0" y="582.0" font-size="21" font-weight="700" text-anchor="middle">WeAct</text>
+<text x="750.0" y="604.0" font-size="15" fill="#445" text-anchor="middle">STM32F405RGT6</text>
+<text x="750.0" y="622.0" font-size="15" fill="#445" text-anchor="middle">di soket cewek 2x15</text>
+<text x="750.0" y="640.0" font-size="15" fill="#445" text-anchor="middle">sensor di bawahnya:</text>
+<text x="750.0" y="658.0" font-size="15" fill="#445" text-anchor="middle">BMI160, BMP280,</text>
+<text x="750.0" y="676.0" font-size="15" fill="#445" text-anchor="middle">GY-271</text>
+<text x="750" y="445" font-size="20" text-anchor="middle" font-weight="700" fill="#1f6b45">^ DEPAN</text>
+<rect x="540" y="340" width="76" height="116" rx="6" fill="#fff" stroke="#667" stroke-width="2"/>
+<text x="578" y="332" font-size="16" text-anchor="middle" font-weight="700" fill="#111">UART6</text>
+<rect x="60" y="340" width="240" height="116" rx="10" fill="#eef3fb" stroke="#334" stroke-width="2.5"/>
+<text x="180.0" y="390.0" font-size="21" font-weight="700" text-anchor="middle">Cadangan</text>
+<text x="180.0" y="412.0" font-size="15" fill="#445" text-anchor="middle">GPS kedua, dll.</text>
+<polyline points="540,360 300,360" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<text x="550" y="365" font-size="15" text-anchor="start" font-weight="600" fill="#111">5V</text>
+<text x="310" y="354" font-size="14" text-anchor="start" font-weight="600" fill="#333">5V</text>
+<polyline points="540,386 300,386" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<text x="550" y="391" font-size="15" text-anchor="start" font-weight="600" fill="#111">G</text>
+<text x="310" y="380" font-size="14" text-anchor="start" font-weight="600" fill="#333">GND</text>
+<polyline points="540,412 300,412" fill="none" stroke="#e0a100" stroke-width="4" stroke-linejoin="round"/>
+<text x="550" y="417" font-size="15" text-anchor="start" font-weight="600" fill="#111">TX6</text>
+<text x="310" y="406" font-size="14" text-anchor="start" font-weight="600" fill="#333">RX</text>
+<polyline points="540,438 300,438" fill="none" stroke="#2a9d4a" stroke-width="4" stroke-linejoin="round"/>
+<text x="550" y="443" font-size="15" text-anchor="start" font-weight="600" fill="#111">RX6</text>
+<text x="310" y="432" font-size="14" text-anchor="start" font-weight="600" fill="#333">TX</text>
+<rect x="540" y="530" width="76" height="116" rx="6" fill="#fff" stroke="#667" stroke-width="2"/>
+<text x="578" y="522" font-size="16" text-anchor="middle" font-weight="700" fill="#111">TELEM</text>
+<rect x="60" y="530" width="240" height="116" rx="10" fill="#eef3fb" stroke="#334" stroke-width="2.5"/>
+<text x="180.0" y="580.0" font-size="21" font-weight="700" text-anchor="middle">Radio telemetri</text>
+<text x="180.0" y="602.0" font-size="15" fill="#445" text-anchor="middle">SiK atau ELRS MAVLink</text>
+<polyline points="540,550 300,550" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<text x="550" y="555" font-size="15" text-anchor="start" font-weight="600" fill="#111">5V</text>
+<text x="310" y="544" font-size="14" text-anchor="start" font-weight="600" fill="#333">5V</text>
+<polyline points="540,576 300,576" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<text x="550" y="581" font-size="15" text-anchor="start" font-weight="600" fill="#111">G</text>
+<text x="310" y="570" font-size="14" text-anchor="start" font-weight="600" fill="#333">GND</text>
+<polyline points="540,602 300,602" fill="none" stroke="#e0a100" stroke-width="4" stroke-linejoin="round"/>
+<text x="550" y="607" font-size="15" text-anchor="start" font-weight="600" fill="#111">TX1</text>
+<text x="310" y="596" font-size="14" text-anchor="start" font-weight="600" fill="#333">RX</text>
+<polyline points="540,628 300,628" fill="none" stroke="#2a9d4a" stroke-width="4" stroke-linejoin="round"/>
+<text x="550" y="633" font-size="15" text-anchor="start" font-weight="600" fill="#111">RX1</text>
+<text x="310" y="622" font-size="14" text-anchor="start" font-weight="600" fill="#333">TX</text>
+<rect x="540" y="720" width="76" height="116" rx="6" fill="#fff" stroke="#667" stroke-width="2"/>
+<text x="578" y="712" font-size="16" text-anchor="middle" font-weight="700" fill="#111">I2C1</text>
+<rect x="60" y="720" width="240" height="116" rx="10" fill="#eef3fb" stroke="#334" stroke-width="2.5"/>
+<text x="180.0" y="770.0" font-size="21" font-weight="700" text-anchor="middle">Kompas GPS</text>
+<text x="180.0" y="792.0" font-size="15" fill="#445" text-anchor="middle">atau airspeed digital</text>
+<polyline points="540,740 300,740" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<text x="550" y="745" font-size="15" text-anchor="start" font-weight="600" fill="#111">5V</text>
+<text x="310" y="734" font-size="14" text-anchor="start" font-weight="600" fill="#333">5V</text>
+<polyline points="540,766 300,766" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<text x="550" y="771" font-size="15" text-anchor="start" font-weight="600" fill="#111">G</text>
+<text x="310" y="760" font-size="14" text-anchor="start" font-weight="600" fill="#333">GND</text>
+<polyline points="540,792 300,792" fill="none" stroke="#2b6cb0" stroke-width="4" stroke-linejoin="round"/>
+<text x="550" y="797" font-size="15" text-anchor="start" font-weight="600" fill="#111">SCL</text>
+<text x="310" y="786" font-size="14" text-anchor="start" font-weight="600" fill="#333">SCL</text>
+<polyline points="540,818 300,818" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round"/>
+<text x="550" y="823" font-size="15" text-anchor="start" font-weight="600" fill="#111">SDA</text>
+<text x="310" y="812" font-size="14" text-anchor="start" font-weight="600" fill="#333">SDA</text>
+<rect x="884" y="340" width="76" height="116" rx="6" fill="#fff" stroke="#667" stroke-width="2"/>
+<text x="922" y="332" font-size="16" text-anchor="middle" font-weight="700" fill="#111">GPS</text>
+<rect x="1200" y="340" width="240" height="116" rx="10" fill="#eef3fb" stroke="#334" stroke-width="2.5"/>
+<text x="1320.0" y="390.0" font-size="21" font-weight="700" text-anchor="middle">Modul GPS</text>
+<text x="1320.0" y="412.0" font-size="15" fill="#445" text-anchor="middle">UART3</text>
+<polyline points="960,360 1200,360" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<text x="950" y="365" font-size="15" text-anchor="end" font-weight="600" fill="#111">5V</text>
+<text x="1190" y="354" font-size="14" text-anchor="end" font-weight="600" fill="#333">5V</text>
+<polyline points="960,386 1200,386" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<text x="950" y="391" font-size="15" text-anchor="end" font-weight="600" fill="#111">G</text>
+<text x="1190" y="380" font-size="14" text-anchor="end" font-weight="600" fill="#333">GND</text>
+<polyline points="960,412 1200,412" fill="none" stroke="#e0a100" stroke-width="4" stroke-linejoin="round"/>
+<text x="950" y="417" font-size="15" text-anchor="end" font-weight="600" fill="#111">TX3</text>
+<text x="1190" y="406" font-size="14" text-anchor="end" font-weight="600" fill="#333">RX</text>
+<polyline points="960,438 1200,438" fill="none" stroke="#2a9d4a" stroke-width="4" stroke-linejoin="round"/>
+<text x="950" y="443" font-size="15" text-anchor="end" font-weight="600" fill="#111">RX3</text>
+<text x="1190" y="432" font-size="14" text-anchor="end" font-weight="600" fill="#333">TX</text>
+<rect x="884" y="530" width="76" height="116" rx="6" fill="#fff" stroke="#667" stroke-width="2"/>
+<text x="922" y="522" font-size="16" text-anchor="middle" font-weight="700" fill="#111">RC</text>
+<rect x="1200" y="530" width="240" height="116" rx="10" fill="#eef3fb" stroke="#334" stroke-width="2.5"/>
+<text x="1320.0" y="580.0" font-size="21" font-weight="700" text-anchor="middle">Receiver ELRS</text>
+<text x="1320.0" y="602.0" font-size="15" fill="#445" text-anchor="middle">CRSF di UART2</text>
+<polyline points="960,550 1200,550" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<text x="950" y="555" font-size="15" text-anchor="end" font-weight="600" fill="#111">5V</text>
+<text x="1190" y="544" font-size="14" text-anchor="end" font-weight="600" fill="#333">5V</text>
+<polyline points="960,576 1200,576" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<text x="950" y="581" font-size="15" text-anchor="end" font-weight="600" fill="#111">G</text>
+<text x="1190" y="570" font-size="14" text-anchor="end" font-weight="600" fill="#333">GND</text>
+<polyline points="960,602 1200,602" fill="none" stroke="#e0a100" stroke-width="4" stroke-linejoin="round"/>
+<text x="950" y="607" font-size="15" text-anchor="end" font-weight="600" fill="#111">TX2</text>
+<text x="1190" y="596" font-size="14" text-anchor="end" font-weight="600" fill="#333">RX</text>
+<polyline points="960,628 1200,628" fill="none" stroke="#2a9d4a" stroke-width="4" stroke-linejoin="round"/>
+<text x="950" y="633" font-size="15" text-anchor="end" font-weight="600" fill="#111">RX2</text>
+<text x="1190" y="622" font-size="14" text-anchor="end" font-weight="600" fill="#333">TX</text>
+<rect x="884" y="720" width="76" height="116" rx="6" fill="#fff" stroke="#667" stroke-width="2"/>
+<text x="922" y="712" font-size="16" text-anchor="middle" font-weight="700" fill="#111">UART4</text>
+<rect x="1200" y="720" width="240" height="116" rx="10" fill="#eef3fb" stroke="#334" stroke-width="2.5"/>
+<text x="1320.0" y="770.0" font-size="21" font-weight="700" text-anchor="middle">Cadangan</text>
+<text x="1320.0" y="792.0" font-size="15" fill="#445" text-anchor="middle">OSD MSP, dll.</text>
+<polyline points="960,740 1200,740" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<text x="950" y="745" font-size="15" text-anchor="end" font-weight="600" fill="#111">5V</text>
+<text x="1190" y="734" font-size="14" text-anchor="end" font-weight="600" fill="#333">5V</text>
+<polyline points="960,766 1200,766" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<text x="950" y="771" font-size="15" text-anchor="end" font-weight="600" fill="#111">G</text>
+<text x="1190" y="760" font-size="14" text-anchor="end" font-weight="600" fill="#333">GND</text>
+<polyline points="960,792 1200,792" fill="none" stroke="#e0a100" stroke-width="4" stroke-linejoin="round"/>
+<text x="950" y="797" font-size="15" text-anchor="end" font-weight="600" fill="#111">TX4</text>
+<text x="1190" y="786" font-size="14" text-anchor="end" font-weight="600" fill="#333">RX</text>
+<polyline points="960,818 1200,818" fill="none" stroke="#2a9d4a" stroke-width="4" stroke-linejoin="round"/>
+<text x="950" y="823" font-size="15" text-anchor="end" font-weight="600" fill="#111">RX4</text>
+<text x="1190" y="812" font-size="14" text-anchor="end" font-weight="600" fill="#333">TX</text>
+<rect x="595" y="110" width="210" height="80" rx="10" fill="#fdecec" stroke="#334" stroke-width="2.5"/>
+<text x="700.0" y="142.0" font-size="21" font-weight="700" text-anchor="middle">Baterai</text>
+<text x="700.0" y="164.0" font-size="15" fill="#445" text-anchor="middle">2S sampai 4S</text>
+<polyline points="655,190 655,290" fill="none" stroke="#d62828" stroke-width="12" stroke-linejoin="round"/>
+<polyline points="745,190 745,290" fill="none" stroke="#222" stroke-width="12" stroke-linejoin="round"/>
+<rect x="630" y="284" width="50" height="34" fill="#d9b44a" stroke="#7a5c00"/><rect x="720" y="284" width="50" height="34" fill="#d9b44a" stroke="#7a5c00"/>
+<text x="655" y="340" font-size="16" text-anchor="middle" font-weight="700" fill="#111">BAT+</text>
+<text x="745" y="340" font-size="16" text-anchor="middle" font-weight="700" fill="#111">BAT-</text>
+<rect x="815" y="110" width="160" height="60" rx="10" fill="#eef3fb" stroke="#334" stroke-width="2.5"/>
+<text x="895.0" y="132.0" font-size="21" font-weight="700" text-anchor="middle">I2C kedua</text>
+<text x="895.0" y="154.0" font-size="15" fill="#445" text-anchor="middle">bus sama</text>
+<polyline points="850,170 850,290" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<text x="850" y="308" font-size="11" text-anchor="middle" font-weight="600" fill="#111">5V</text>
+<polyline points="878,170 878,290" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<text x="878" y="308" font-size="11" text-anchor="middle" font-weight="600" fill="#111">G</text>
+<polyline points="906,170 906,290" fill="none" stroke="#2b6cb0" stroke-width="4" stroke-linejoin="round"/>
+<text x="906" y="308" font-size="11" text-anchor="middle" font-weight="600" fill="#111">SCL</text>
+<polyline points="934,170 934,290" fill="none" stroke="#e8590c" stroke-width="4" stroke-linejoin="round"/>
+<text x="934" y="308" font-size="11" text-anchor="middle" font-weight="600" fill="#111">SDA</text>
+<text x="1000" y="150" font-size="15" text-anchor="start" font-weight="400" fill="#445">USB-C di tengah depan: flash dan konfigurasi</text>
+<rect x="595" y="952" width="50" height="34" fill="#d9b44a" stroke="#7a5c00"/><rect x="685" y="952" width="50" height="34" fill="#d9b44a" stroke="#7a5c00"/>
+<text x="620" y="942" font-size="16" text-anchor="middle" font-weight="700" fill="#111">ESC+</text>
+<text x="710" y="942" font-size="16" text-anchor="middle" font-weight="700" fill="#111">ESC-</text>
+<rect x="580" y="850" width="210" height="66" rx="5" fill="#fff" stroke="#667" stroke-width="2"/>
+<text x="685" y="872" font-size="16" text-anchor="middle" font-weight="700" fill="#111">S1 sampai S10</text>
+<text x="685" y="894" font-size="13" text-anchor="middle" font-weight="400" fill="#445">S sinyal / V rel servo / G</text>
+<rect x="805" y="850" width="135" height="66" rx="5" fill="#fff" stroke="#667" stroke-width="2"/>
+<text x="872" y="872" font-size="16" text-anchor="middle" font-weight="700" fill="#111">AUX</text>
+<text x="872" y="894" font-size="13" text-anchor="middle" font-weight="400" fill="#445">buzzer, RSSI, OSD</text>
+<rect x="540" y="1140" width="250" height="90" rx="10" fill="#fdecec" stroke="#334" stroke-width="2.5"/>
+<text x="665.0" y="1177.0" font-size="21" font-weight="700" text-anchor="middle">ESC + BEC</text>
+<text x="665.0" y="1199.0" font-size="15" fill="#445" text-anchor="middle">kabel 3 pin ke salah satu S</text>
+<polyline points="620,986 620,1140" fill="none" stroke="#d62828" stroke-width="12" stroke-linejoin="round"/>
+<polyline points="710,986 710,1140" fill="none" stroke="#222" stroke-width="12" stroke-linejoin="round"/>
+<rect x="150" y="1140" width="300" height="90" rx="10" fill="#fff7e0" stroke="#334" stroke-width="2.5"/>
+<text x="300.0" y="1177.0" font-size="21" font-weight="700" text-anchor="middle">Servo</text>
+<text x="300.0" y="1199.0" font-size="15" fill="#445" text-anchor="middle">S, V, G di pin header</text>
+<polyline points="580,862 505,862 505,1115 505,1115 505,1165 450,1165" fill="none" stroke="#e0a100" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="580,882 493,882 493,1115 493,1115 493,1183 450,1183" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="580,902 481,902 481,1115 481,1115 481,1201 450,1201" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="745,916 745,1140" fill="none" stroke="#e0a100" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="757,916 757,1140" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="769,916 769,1140" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<rect x="960" y="1140" width="260" height="90" rx="10" fill="#f3eefb" stroke="#334" stroke-width="2.5"/>
+<text x="1090.0" y="1177.0" font-size="21" font-weight="700" text-anchor="middle">Buzzer modul 3 pin</text>
+<text x="1090.0" y="1199.0" font-size="15" fill="#445" text-anchor="middle">sinyal ke BZ di AUX</text>
+<polyline points="850,916 850,1075 1010,1075 1010,1140" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="864,916 864,1061 1070,1061 1070,1140" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="878,916 878,1047 1130,1047 1130,1140" fill="none" stroke="#e0a100" stroke-width="4" stroke-linejoin="round"/>
+<text x="985" y="985" font-size="15" text-anchor="start" font-weight="600" fill="#b00020">Jumper VX&gt;5V: pasang hanya jika BEC ESC maks. 5,5 V</text>
+<text x="985" y="1010" font-size="15" text-anchor="start" font-weight="400" fill="#b00020">Lepas jumper untuk BEC 6 V ke atas atau servo HV</text>
+<polyline points="90,1285 130,1285" fill="none" stroke="#d62828" stroke-width="6" stroke-linejoin="round"/>
+<text x="140" y="1291" font-size="16" text-anchor="start" font-weight="400" fill="#111">5V / positif</text>
+<polyline points="320,1285 360,1285" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round"/>
+<text x="370" y="1291" font-size="16" text-anchor="start" font-weight="400" fill="#111">GND / negatif</text>
+<polyline points="550,1285 590,1285" fill="none" stroke="#e0a100" stroke-width="6" stroke-linejoin="round"/>
+<text x="600" y="1291" font-size="16" text-anchor="start" font-weight="400" fill="#111">TX dari FC / sinyal</text>
+<polyline points="780,1285 820,1285" fill="none" stroke="#2a9d4a" stroke-width="6" stroke-linejoin="round"/>
+<text x="830" y="1291" font-size="16" text-anchor="start" font-weight="400" fill="#111">RX ke FC</text>
+<polyline points="1010,1285 1050,1285" fill="none" stroke="#2b6cb0" stroke-width="6" stroke-linejoin="round"/>
+<text x="1060" y="1291" font-size="16" text-anchor="start" font-weight="400" fill="#111">SCL</text>
+<polyline points="1240,1285 1280,1285" fill="none" stroke="#e8590c" stroke-width="6" stroke-linejoin="round"/>
+<text x="1290" y="1291" font-size="16" text-anchor="start" font-weight="400" fill="#111">SDA</text>
+</svg>
